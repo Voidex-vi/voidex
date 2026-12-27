@@ -1,0 +1,29 @@
+{
+  "name": "kairo-game",
+  "version": "13.2.0",
+  "description": "KAIRO GAME V13 - Neon online gaming platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js"
+  },
+  "keywords": [
+    "kairo",
+    "game",
+    "multiplayer",
+    "socket.io",
+    "arcade",
+    "gaming"
+  ],
+  "author": "KAIRO GAME",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1",
+    "chess.js": "0.13.4"
+  }
+}
